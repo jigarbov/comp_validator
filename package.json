@@ -8,8 +8,7 @@
     "del": "^6.0.0",
     "gulp": "^5.0.1",
     "gulp-cli": "^3.1.0",
-    "gulp-sourcemaps": "^3.0.0",
-    "gulp-typescript": "^6.0.0-alpha.1",
+    "gulp-sourcemaps": "^2.6.5",
     "source-map": "^0.7.4",
     "typescript": "^4.4.3"
   },
@@ -19,7 +18,6 @@
   },
   "dependencies": {
     "@minecraft/server": "^1.7.0",
-    "@minecraft/server-ui": "1.1.0",
-    "decode-uri-component": "^0.2.2"
+    "@minecraft/server-ui": "1.1.0"
   }
 }
